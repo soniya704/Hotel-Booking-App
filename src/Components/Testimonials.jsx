@@ -9,8 +9,8 @@ export const Testimonials = () => {
     bg-slate-50'>
             <Title title='What Our Guests Say' subTitle='Discover discerning why travelers consistently choose quickstay for their exclusive and luxurious accomodations around the world' />
             <div className='flex flex-wrap items-center gap-6 mt-20'>
-                {testimonials.map((testimonial) => (
-                    <div className='bgg-white rounded-xl p-5 shadow'>
+                {testimonials.map((testimonial, index) => (
+                    <div key={index} className='bgg-white rounded-xl p-5 shadow'>
                         <div className='flex items-center gap-3'>
                             <img src={testimonial.image} alt={testimonial.name} className='w-12 h-12 founded-full' />
                             <div>
